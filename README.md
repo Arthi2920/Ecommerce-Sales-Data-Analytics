@@ -193,6 +193,3 @@ Arthi J
 
 Skills: SQL | Python | Pandas | Data Analysis | Data Visualization | Power BI
 
-**Arthi J**
-
-**Skills:** SQL | Python | Pandas | Data Analysis | Data Visualization | Power BI
